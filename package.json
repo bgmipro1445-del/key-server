@@ -1,0 +1,12 @@
+{
+  "name": "8ball-key-server",
+  "version": "1.0.0",
+  "description": "8Ball Pool Key Verification Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
